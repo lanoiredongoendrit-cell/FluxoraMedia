@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FluxoraMedia | Digital Acquisition & Growth</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;900&display=swap');
+        
+        :root {
+            --electric-blue: #00d2ff;
+            --glacier-white: #e0f2fe;
+            --bg-dark: #010206;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-dark);
+            color: #ffffff;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        /* Ambient Glow Palette */
+        .ambient-glow {
+            position: fixed;
+            border-radius: 50%;
+            filter: blur(100px);
+            z-index: -1;
+            opacity: 0.5;
+            pointer-events: none;
+            transition: all 1s ease;
+        }
+
+        @media (min-width: 768px) {
+            .ambient-glow { filter: blur(150px); opacity: 0.6; }
+        }
+
+        .glow-1 {
+            width: 350px; height: 350px;
+            background: radial-gradient(circle, var(--electric-blue), transparent);
+            top: -100px; left: -50px;
+            animation: float 15s infinite alternate;
+        }
+
+        .glow-2 {
+            width: 450px; height: 450px;
+            background: radial-gradient(circle, var(--electric-blue), transparent);
+            bottom: -100px; right: -50px;
+            animation: float 20s infinite alternate-reverse;
+            opacity: 0.4;
+        }
+
+        @media (min-width: 768px) {
+            .glow-1 { width: 800px; height: 800px; top: -200px; left: -100px; }
+            .glow-2 { width: 900px; height: 900px; bottom: -200px; right: -100px; }
+        }
+
+        @keyframes float {
+            0% { transform: translate(0, 0); }
+            100% { transform: translate(50px, 30px); }
+        }
+
+        /* Hero gradient with Electric Blue atmosphere */
+        .hero-gradient {
+            background: radial-gradient(circle at 50% 50%, rgba(0, 210, 255, 0.1) 0%, rgba(1, 2, 6, 1) 90%);
+        }
+
+        .glass-nav {
+            background: rgba(1, 2, 6, 0.85);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(0, 210, 255, 0.15);
+        }
+
+        .neon-card {
+            background: rgba(10, 15, 25, 0.4);
+            border: 1px solid rgba(0, 210, 255, 0.15);
+            backdrop-filter: blur(12px);
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        @media (hover: hover) {
+            .neon-card:hover {
+                border-color: var(--electric-blue);
+                background: rgba(0, 210, 255, 0.08);
+                box-shadow: 0 0 40px rgba(0, 210, 255, 0.2);
+                transform: translateY(-5px);
+            }
+        }
+
+        .electric-btn {
+            background: var(--electric-blue);
+            color: #000;
+            box-shadow: 0 0 25px rgba(0, 210, 255, 0.4);
+            transition: all 0.4s ease;
+        }
+
+        .electric-btn:active {
+            transform: scale(0.95);
+        }
+
+        @media (hover: hover) {
+            .electric-btn:hover {
+                box-shadow: 0 0 50px rgba(0, 210, 255, 0.7);
+                transform: scale(1.02);
+                background: #fff;
+            }
+        }
+
+        .glacier-text {
+            color: var(--glacier-white);
+            opacity: 0.95;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+    
+    <!-- Unified Electric Blue Glows -->
+    <div class="ambient-glow glow-1"></div>
+    <div class="ambient-glow glow-2"></div>
+
+    <nav class="fixed w-full z-50 glass-nav transition-all duration-300 py-4">
+        <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+            <div class="flex items-center space-x-2.5">
+                <div class="w-8 h-8 md:w-9 md:h-9 bg-[#00d2ff] rounded flex items-center justify-center font-black text-black shadow-[0_0_20px_rgba(0,210,255,0.6)]">F</div>
+                <span class="text-lg md:text-xl font-black tracking-tighter">Fluxora<span class="text-[#00d2ff]">Media</span></span>
+            </div>
+            
+            <div class="hidden md:flex space-x-8 text-[10px] font-bold uppercase tracking-[0.2em] text-gray-400">
+                <a href="#vision" class="hover:text-[#00d2ff] transition-all">Capability</a>
+                <a href="#contact" class="hover:text-[#00d2ff] transition-all">Partnership</a>
+            </div>
+
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLScYTIPKBlW8up18BZLjqvhTjByPDO_HntrFz8f1PQNoBR0CBg/viewform?usp=publish-editor" target="_blank" class="px-5 py-2 md:px-6 md:py-2.5 rounded-full text-[9px] font-black uppercase tracking-widest electric-btn">Book Discovery</a>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center hero-gradient pt-24 pb-16">
+        <div class="max-w-7xl mx-auto px-6 text-center relative z-10">
+            <div class="inline-flex items-center px-3 py-1 rounded-full border border-[#00d2ff]/40 bg-[#00d2ff]/10 text-[#00d2ff] text-[8px] md:text-[9px] font-black uppercase tracking-[0.3em] mb-8">
+                Performance-Driven Digital Acquisition
+            </div>
+            <!-- Title made slightly smaller (reduced from 7xl/5xl to 6xl/4xl) -->
+            <h1 class="text-3xl sm:text-4xl md:text-6xl font-black mb-6 md:mb-8 leading-[1.1] md:leading-[0.95] tracking-tight">
+                SCALING ASSETS. <br> 
+                <span class="text-transparent bg-clip-text bg-gradient-to-b from-white to-white/40">MAXIMIZING ROI.</span>
+            </h1>
+            <p class="text-sm md:text-lg glacier-text mb-10 md:mb-12 max-w-lg md:max-w-xl mx-auto font-light leading-relaxed">
+                We build high-performance marketing infrastructure for brands that demand authority, precision, and measurable growth.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4 md:gap-6">
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLScYTIPKBlW8up18BZLjqvhTjByPDO_HntrFz8f1PQNoBR0CBg/viewform?usp=publish-editor" target="_blank" class="w-full sm:w-auto px-8 py-4 rounded-xl text-[9px] md:text-[10px] font-black uppercase tracking-[0.2em] electric-btn text-center">Inquire for Partnership</a>
+                <a href="#vision" class="w-full sm:w-auto px-8 py-4 rounded-xl text-[9px] md:text-[10px] font-black uppercase tracking-[0.2em] border border-white/10 hover:bg-white/5 transition-all text-center">Our Methodology</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="vision" class="py-20 md:py-32">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 3 Reasons text updated to glacier-white for readability -->
+                <div class="p-8 md:p-10 rounded-[1.5rem] neon-card">
+                    <div class="text-[#00d2ff] mb-6">
+                        <i class="fa-solid fa-chart-line text-2xl md:text-3xl"></i>
+                    </div>
+                    <h3 class="text-base md:text-lg font-black uppercase tracking-tight mb-3">Acquisition</h3>
+                    <p class="text-xs md:text-sm text-[#e0f2fe] leading-relaxed font-normal">Strategic deployment of targeted campaigns designed to convert attention into high-intent leads.</p>
+                </div>
+                <div class="p-8 md:p-10 rounded-[1.5rem] neon-card">
+                    <div class="text-[#00d2ff] mb-6">
+                        <i class="fa-solid fa-shield-halved text-2xl md:text-3xl"></i>
+                    </div>
+                    <h3 class="text-base md:text-lg font-black uppercase tracking-tight mb-3">Retention</h3>
+                    <p class="text-xs md:text-sm text-[#e0f2fe] leading-relaxed font-normal">Infrastructure focused on long-term brand authority and community LTV through elite content production.</p>
+                </div>
+                <div class="p-8 md:p-10 rounded-[1.5rem] neon-card">
+                    <div class="text-[#00d2ff] mb-6">
+                        <i class="fa-solid fa-network-wired text-2xl md:text-3xl"></i>
+                    </div>
+                    <h3 class="text-base md:text-lg font-black uppercase tracking-tight mb-3">Automation</h3>
+                    <p class="text-xs md:text-sm text-[#e0f2fe] leading-relaxed font-normal">Streamlined systems that handle the complexity of modern social landscapes with algorithmic precision.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 md:py-32 relative">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center">
+                <h2 class="text-3xl md:text-5xl font-black mb-6 md:mb-8">SECURE PARTNERSHIP</h2>
+                <p class="text-gray-400 max-w-sm md:max-w-lg mx-auto mb-10 md:mb-12 text-xs md:text-sm">We operate on a select-client basis to ensure maximum output. Submit a brief to initiate the discovery process.</p>
+                
+                <div class="flex justify-center">
+                    <a href="https://docs.google.com/forms/d/e/1FAIpQLScYTIPKBlW8up18BZLjqvhTjByPDO_HntrFz8f1PQNoBR0CBg/viewform?usp=publish-editor" target="_blank" class="group flex items-center space-x-4 p-5 md:p-6 rounded-2xl bg-white/[0.03] border border-white/10 hover:border-[#00d2ff] transition-all w-full md:w-auto">
+                        <div class="w-10 h-10 md:w-12 md:h-12 bg-[#00d2ff]/10 rounded-full flex items-center justify-center text-[#00d2ff] group-hover:shadow-[0_0_20px_rgba(0,210,255,0.4)] transition-all">
+                            <i class="fa-solid fa-file-invoice"></i>
+                        </div>
+                        <div class="text-left">
+                            <p class="text-[8px] font-black uppercase tracking-widest text-gray-500">Discovery Brief</p>
+                            <p class="text-xs md:text-sm font-bold">Apply for Consultation</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-16 md:py-20 bg-[#000000] border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="flex items-center justify-center space-x-2 mb-8 md:mb-10">
+                <div class="w-6 h-6 bg-[#00d2ff] rounded flex items-center justify-center font-black text-black text-[10px]">F</div>
+                <span class="text-base md:text-lg font-black tracking-tighter">Fluxora<span class="text-[#00d2ff]">Media</span></span>
+            </div>
+            <p class="text-[8px] md:text-[9px] text-gray-600 font-bold uppercase tracking-[0.4em] md:tracking-[0.5em]">&copy; 2024 FluxoraMedia. Quantitative Digital Growth.</p>
+        </div>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2');
+                nav.classList.remove('py-4');
+                nav.classList.add('bg-[#010206]/95');
+            } else {
+                nav.classList.add('py-4');
+                nav.classList.remove('py-2');
+                nav.classList.remove('bg-[#010206]/95');
+            }
+        });
+    </script>
+</body>
+</html>
